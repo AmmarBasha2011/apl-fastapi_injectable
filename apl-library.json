@@ -1,0 +1,20 @@
+{
+  "name": "fastapi_injectable",
+  "package": "fastapi-injectable",
+  "version": "1.0.0",
+  "title": "مكتبة fastapi_injectable — مكتبة fastapi_injectable للغة APL للغة APL",
+  "description": "مكتبة fastapi_injectable للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_injectable.",
+  "entry": "fastapi_injectable_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastapi-injectable"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastapi_injectable"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_injectable"
+}
